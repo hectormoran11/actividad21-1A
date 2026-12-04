@@ -1,31 +1,49 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: home
-title: Acerca de
-permalink: /about/
+title: Club Baloncesto Bahía
 author: Héctor Morán
 ---
 
-## ¿Quién escribe este blog?
+# Bienvenidos al Club Baloncesto Bahía
 
-Hola, soy **Héctor Morán**, estudiante del ciclo de ASIR (Administración de Sistemas Informáticos en Red). Este espacio nace como un cuaderno de bitácora personal para recopilar prácticas, configuraciones de servidores y despliegues en red.
+Somos un club de barrio que apuesta por **el baloncesto como escuela de valores**. Aquí encontrarás *noticias*, crónicas de partidos y toda la información para socios y familias.
 
-"La curiosidad por entender cómo funciona la tecnología desde la capa más baja es lo que impulsa cada práctica en el laboratorio."
+## Nuestros equipos
 
+### Categorías de base
+
+- Premini (6-8 años)
+- Mini (9-11 años)
+- Infantil (12-13 años)
+- Cadete (14-15 años)
+
+### Categorías superiores
+
+1. Junior
+2. Senior masculino
+3. Senior femenino
+
+## Horarios de entrenamiento
+
+| Equipo | Días | Horario | Pabellón |
+|--------|------|---------|----------|
+| Mini | Lunes y miércoles | 17:00 - 18:30 | Pabellón Norte |
+| Infantil | Martes y jueves | 18:00 - 19:30 | Pabellón Norte |
+| Senior | Lunes, miércoles y viernes | 20:30 - 22:00 | Pabellón Central |
+
+## Nuestro lema
+
+> "El talento gana partidos, pero el trabajo en equipo gana campeonatos."
+ 
 ---
+## Nuestro balón
 
-## Mis aficiones y gustos
+![Balón de baloncesto sobre la cancha]({{ "/assets/images/portada/balon.webp" | relative_url }})
 
-Fuera de la pantalla y la terminal, disfruto de varias actividades e intereses personales:
+## Más información
 
-* **Tecnología:** Trastear con entornos virtuales, servidores locales en VMware y laboratorios de redes.
-* **Música:** Me gustan  diferentes géneros musicales, con especial aprecio por el hip-hop clásico y el R&B.
-* **Cine y Películas:** Ver y analizar películas de distintos géneros y épocas.
-* **Deporte:** Me gusta el deporte en general, especialmente el baloncesto siendo mi equipo favorito los *New York Knicks* y el futbol siendo mi equipo favorito los *New York Jets*.
+- Visita la página [Acerca de]({{ "/about/" | relative_url }}).
+- Consulta nuestros [últimos posts]({{ "/blog/" | relative_url }}).
+- Escríbenos a [{{ site.email }}](mailto:{{ site.email }}).
 
-### Redes y contacto
-
-Puedes encontrar más proyectos y documentación técnica en mi perfil de GitHub o conectar conmigo a través de mi [perfil de LinkedIn](https://www.linkedin.com/in/hector-moran-bb65a1444/).
 ---
